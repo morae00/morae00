@@ -17,21 +17,33 @@
 
 ## 🚀 Projects (2026)
 
+### ⭐ 대표작: AX Office V2 🔒
+
 <div align="center">
-  <a href="https://github.com/morae00/claude-office">
-    <img src="https://raw.githubusercontent.com/morae00/claude-office/main/docs/office-desktop.png" width="820" alt="Claude Office: Claude Code 세션을 보여 주는 실시간 3D 사무실" />
-  </a>
+  <img src="https://raw.githubusercontent.com/morae00/claude-office/main/docs/office-desktop.png" width="820" alt="AX Office의 사무실 화면: AI 세션이 방을 옮겨 다니며 일하는 모습" />
   <br />
-  <sub>Claude Office: Claude Code가 지금 무엇을 하는지 작은 사무실로 보여 주는 실시간 대시보드</sub>
+  <sub>예시 화면 (가짜 데이터로 돌린 데모). AI가 지금 무엇을 하는지 방과 캐릭터로 보여 줍니다</sub>
 </div>
 
 <br />
 
+**AI 세션 · 법무 · 재무 · 결재를 한 건물에서 관리하는 1인 AI 컴퍼니 운영실.** Claude Code 작업을 사무실로 보여 주던 Claude Office를 운영 도구로 키운 두 번째 버전입니다. V2 저장소는 비공개이고, 사무실 화면까지 담긴 첫 버전은 [claude-office](https://github.com/morae00/claude-office)에 공개돼 있습니다.
+
+| | |
+|---|---|
+| **보이게** | Claude Code와 Codex 세션을 같은 층에 모아 보여 줍니다. 파일을 읽으면 자료실, 명령을 돌리면 서버실로 캐릭터가 움직이고, 원격 서버의 세션도 함께 봅니다. |
+| **맡기고** | 법무팀은 규칙 스캐너 → 검토 에이전트 → 게이트 순서로 출시 전 위험을 걸러 냅니다. 재무팀은 원장을 코드로 계산하고, 에이전트는 해석과 주간 브리핑만 맡습니다. |
+| **결정만** | 내 승인이 필요한 일은 결재함에 모입니다. 알림 규칙, 하루 요약, 조용한 시간, 미루기를 지원합니다. |
+| **만든 방식** | 단계별 지시서(P0 ~ P5)를 쓰고 Claude Code 세션에 한 단계씩 맡겼습니다. 겹치지 않는 단계는 두 세션에 동시에 맡겼고, 단계마다 브랜치와 PR, 완료 기준과 테스트를 뒀습니다. |
+| **원칙** | 외부 패키지 0개(Node 내장 기능만), 기본은 읽기 전용, 돈은 LLM이 아니라 코드가 계산, 모르는 값은 추정하지 않고 "미등록"으로 표시 |
+| **스택** | Node.js · SQLite · Canvas · SSE · MCP · tmux · SSH |
+| **AI 도구** | Claude Code · Codex |
+
+### 다른 프로젝트
+
 | 프로젝트 | 무엇을 만들었나 | 스택 | AI 도구 |
 |---|---|---|---|
 | **사내 영업 CRM** 🔒 | 잠재고객 → 영업기회 → 수주 → 수금 → 고객문의를 한곳에서 관리하는 사내 포털. 칸반 파이프라인, 수주·수금 피벗 분석, 결재, 대시보드 위젯 배치, 대화형 AI 업무 비서. 스펙 27개 절을 먼저 쓰고 약 3주 반 동안 화면 28개를 구현 | Python · FastAPI · PostgreSQL · SQLAlchemy · Alembic · HTMX · Chart.js | Claude Code |
-| [**Claude Office**](https://github.com/morae00/claude-office) | Claude Code 세션을 실시간 3D 사무실로 보여 주는 로컬 대시보드. 도구에 따라 캐릭터가 방을 옮겨 다니고, 내 결정을 기다리는 세션을 한곳에 모아 보여 줌. 여러 계정, SSH·tmux 원격, 휴대폰 보기 지원. 외부 패키지 0개 | Node.js · Canvas · SSE · tmux · SSH | Claude Code |
-| **AX Office V2** 🔒 | Claude Office의 확장판. Claude와 Codex 세션을 한 화면에 모으고 법무 검토, 재무 원장, 결재함을 더한 1인 AI 컴퍼니 운영실. 단계별 지시서로 여러 세션에 병렬로 작업을 맡김 | Node.js · SQLite · MCP | Claude Code · Codex |
 | [**모바일 청첩장**](https://github.com/morae00/wedding-invitation-template) | 직접 배포해 사용한 모바일 청첩장과 공개 템플릿. 스크롤 등장 애니메이션, 갤러리, 계좌 복사, 방명록, 브라우저에서 바로 고치는 편집 모드 | React · TypeScript · Vite · Tailwind CSS · Framer Motion · Cloudflare Pages · D1 | Codex |
 | **RFP 분석·제안서 검토 도구** 🔒 | RFP에서 요구사항을 추출하고 제안서의 누락과 위험을 찾아 주는 Human-in-the-loop 도구. AI 결과를 사람이 승인·수정·제외하는 검수 화면, 문서 기반 챗봇 | Python · FastAPI · RAG · Pydantic · Redis/RQ · PostgreSQL | Claude Code |
 | **Daily Briefing Agent** 🔒 | 업무 메일을 매일 아침 수집·요약해 브리핑 메일로 보내는 자동화 에이전트. 내가 직접 해야 할 일을 수신자와 본문 근거로 분류 | Python · OpenAI API · GitHub Actions | |
