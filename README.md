@@ -20,9 +20,9 @@
 ### ⭐ 대표작: AX Office V2 🔒
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/morae00/claude-office/main/docs/office-desktop.png" width="820" alt="AX Office의 사무실 화면: AI 세션이 방을 옮겨 다니며 일하는 모습" />
+  <img src="https://raw.githubusercontent.com/morae00/morae00/main/assets/ax-office-v2.png" width="820" alt="AX Office의 사무실 화면: AI 세션이 방을 옮겨 다니며 일하는 모습" />
   <br />
-  <sub>예시 화면 (가짜 데이터로 돌린 데모). AI가 지금 무엇을 하는지 방과 캐릭터로 보여 줍니다</sub>
+  <sub>예시 화면 (일부 프로젝트 이름은 바꿨습니다). AI가 지금 무엇을 하는지 방과 캐릭터로 보여 줍니다</sub>
 </div>
 
 <br />
